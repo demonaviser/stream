@@ -1,0 +1,8 @@
+{
+  "name": "StreamingStatus",
+  "description": "Sets your activity to Streaming (purple status) with editable name",
+  "authors": [{ "name": "You" }],
+  "main": "index.js",
+  "hash": "b4f3388771f994b3f516727f0e0e0f6e39fb3a34ceb600e435a03f2ee3e9c288",
+  "vendetta": { "icon": "ic_activity_24px" }
+}
