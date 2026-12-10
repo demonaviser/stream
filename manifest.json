@@ -1,1 +1,5 @@
-deleted
+"plugins": [
+  { "name": "A" },
+  { "name": "B" },
+  { "name": "C" }
+]
